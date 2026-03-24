@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bindhyeshwori Home Centre & Furniture Pvt. Ltd. — Business Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D4A0;
+    --gold-dark: #9A7A2E;
+    --dark: #0F0D0A;
+    --dark-2: #1A1713;
+    --dark-3: #242018;
+    --mid: #3A3428;
+    --cream: #F5EFE3;
+    --cream-2: #EDE4D0;
+    --white: #FDFAF4;
+    --text-muted: #8A7E68;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--dark);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ─── COVER PAGE ─── */
+  .cover {
+    min-height: 100vh;
+    background: var(--dark-2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 60px 40px;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,168,76,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 50% 100%, rgba(201,168,76,0.05) 0%, transparent 50%);
+  }
+
+  .cover-ornament {
+    width: 320px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 48px;
+  }
+
+  .cover-ornament-v {
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(180deg, transparent, var(--gold), transparent);
+    margin: 0 auto 48px;
+  }
+
+  .cover-tag {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.45em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+
+  .cover-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--white);
+    letter-spacing: 0.02em;
+    max-width: 800px;
+    margin-bottom: 16px;
+  }
+
+  .cover-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .cover-sub {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 56px;
+  }
+
+  .cover-meta {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cover-meta-item {
+    text-align: center;
+  }
+
+  .cover-meta-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .cover-meta-label {
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .cover-divider {
+    width: 1px;
+    height: 48px;
+    background: var(--mid);
+  }
+
+  /* ─── SECTIONS ─── */
+  section {
+    padding: 96px 0;
+    position: relative;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 48px;
+  }
+
+  .container-wide {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 48px;
+  }
+
+  /* ─── SECTION HEADER ─── */
+  .section-header {
+    margin-bottom: 64px;
+  }
+
+  .section-eyebrow {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.45em;
+    color: var(--gold);
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .section-eyebrow::after {
+    content: '';
+    flex: 1;
+    max-width: 60px;
+    height: 1px;
+    background: var(--gold-dark);
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--white);
+    letter-spacing: 0.01em;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  /* ─── DIVIDER ─── */
+  .gold-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--mid), transparent);
+    margin: 0;
+  }
+
+  /* ─── ABOUT ─── */
+  .about {
+    background: var(--dark);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--cream-2);
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+
+  .about-text p:first-child::first-letter {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px;
+    font-weight: 300;
+    color: var(--gold);
+    float: left;
+    line-height: 0.8;
+    margin-right: 10px;
+    margin-top: 8px;
+  }
+
+  .about-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .stat-block {
+    border-left: 1px solid var(--gold-dark);
+    padding-left: 24px;
+  }
+
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+
+  .stat-desc {
+    font-size: 12px;
+    color: var(--cream-2);
+    margin-top: 8px;
+    line-height: 1.6;
+  }
+
+  /* ─── SERVICES ─── */
+  .services {
+    background: var(--dark-2);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--mid);
+  }
+
+  .service-card {
+    background: var(--dark-2);
+    padding: 40px 32px;
+    transition: background 0.3s;
+  }
+
+  .service-card:hover {
+    background: var(--dark-3);
+  }
+
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    color: var(--gold-dark);
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .service-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .service-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* ─── NOTABLE PROJECTS ─── */
+  .projects {
+    background: var(--dark);
+  }
+
+  .projects-intro {
+    font-size: 14px;
+    color: var(--cream-2);
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 56px;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+
+  .project-category {
+    margin-bottom: 8px;
+  }
+
+  .project-cat-title {
+    font-size: 9px;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--mid);
+  }
+
+  .project-list {
+    list-style: none;
+  }
+
+  .project-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(58,52,40,0.4);
+    font-size: 13px;
+    color: var(--cream-2);
+    transition: color 0.2s;
+  }
+
+  .project-list li:hover {
+    color: var(--gold-light);
+  }
+
+  .project-list li::before {
+    content: '—';
+    color: var(--gold-dark);
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+
+  .project-list li.ongoing {
+    color: var(--gold-light);
+  }
+
+  .project-list li.ongoing::before {
+    content: '●';
+    color: var(--gold);
+    font-size: 7px;
+    position: relative;
+    top: -1px;
+  }
+
+  .ongoing-badge {
+    font-size: 8px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 2px 8px;
+    margin-left: auto;
+    text-transform: uppercase;
+  }
+
+  /* ─── CLIENTS MARQUEE AREA ─── */
+  .clients-highlight {
+    background: var(--dark-2);
+    padding: 80px 0;
+  }
+
+  .clients-note {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-bottom: 56px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+  }
+
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--mid);
+  }
+
+  .client-item {
+    background: var(--dark-2);
+    padding: 28px 20px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.4;
+    transition: all 0.2s;
+  }
+
+  .client-item:hover {
+    background: var(--dark-3);
+    color: var(--cream);
+  }
+
+  /* ─── HOTEL HOSPITALITY FOCUS ─── */
+  .hospitality {
+    background: var(--dark-3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hospitality::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 50%;
+    height: 100%;
+    background: radial-gradient(ellipse at right, rgba(201,168,76,0.04) 0%, transparent 70%);
+  }
+
+  .hospitality-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .hospitality-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--cream-2);
+    margin-bottom: 16px;
+  }
+
+  .hosp-projects {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: var(--mid);
+  }
+
+  .hosp-project-item {
+    background: var(--dark-3);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .hosp-project-name {
+    font-size: 13px;
+    color: var(--cream);
+  }
+
+  .hosp-project-tag {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  /* ─── QUOTE ─── */
+  .quote-section {
+    background: var(--dark);
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    color: var(--gold-dark);
+    line-height: 0.5;
+    margin-bottom: 32px;
+    opacity: 0.4;
+  }
+
+  .quote-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 3vw, 36px);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--cream);
+    max-width: 700px;
+    margin: 0 auto 32px;
+    line-height: 1.4;
+  }
+
+  .quote-attr {
+    font-size: 10px;
+    letter-spacing: 0.35em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  /* ─── CONTACT ─── */
+  .contact {
+    background: var(--dark-2);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+
+  .contact-item {
+    margin-bottom: 32px;
+  }
+
+  .contact-label {
+    font-size: 9px;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .contact-value {
+    font-size: 14px;
+    color: var(--cream);
+    line-height: 1.6;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid var(--mid);
+    padding: 48px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--gold-light);
+    letter-spacing: 0.1em;
+    margin-bottom: 16px;
+  }
+
+  .footer-tagline {
+    font-size: 10px;
+    letter-spacing: 0.35em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  /* ─── PRINT ─── */
+  @media print {
+    body { background: white; color: black; }
+    .cover { background: #1A1713; min-height: auto; padding: 80px 40px; }
+    section { page-break-inside: avoid; }
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .about-grid, .projects-grid, .hospitality-inner, .contact-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    .services-grid { grid-template-columns: 1fr; }
+    .clients-grid { grid-template-columns: repeat(2, 1fr); }
+    .container, .container-wide { padding: 0 24px; }
+    section { padding: 64px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ COVER ═══ -->
+<div class="cover">
+  <div class="cover-tag">Business Profile · Est. 1981 · Pokhara, Nepal</div>
+
+  <div class="cover-ornament"></div>
+
+  <h1 class="cover-title">
+    Bindhyeshwori<br>
+    <em>Home Centre</em><br>
+    & Furniture
+  </h1>
+
+  <p class="cover-sub">private limited | Pokhara Industrial Estate</p>
+
+  <div class="cover-ornament-v"></div>
+
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="cover-meta-num">43+</div>
+      <div class="cover-meta-label">Years of Excellence</div>
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-item">
+      <div class="cover-meta-num">50+</div>
+      <div class="cover-meta-label">Landmark Projects</div>
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-item">
+      <div class="cover-meta-num">9+</div>
+      <div class="cover-meta-label">Ropanis of Facility</div>
+    </div>
+  </div>
+</div>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">About Us</div>
+      <h2 class="section-title">Nepal's Premier<br><em>Custom Furniture Manufacturer</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Established within the premises of Pokhara Industrial Estate in March 1981, Bindhyeshwori Home Centre & Furniture Pvt. Ltd. has grown into one of Nepal's most trusted names in bespoke furniture manufacturing and interior solutions. For over four decades, we have been the craftsmen behind some of the region's most distinguished spaces.</p>
+        <p>Our 9-ropani facility — 45% covered by purpose-built sheds — houses integrated capabilities spanning wood workshops, wood coating lines, and research department, enabling us to deliver complete turnkey interior solutions under a single, accountable partnership.</p>
+        <p>We are proud members of the Pokhara Chamber of Commerce and Industry, and have successfully executed projects funded by the Asian Development Bank, UNICEF, and international development organisations — a testament to the standards we uphold.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-block">
+          <div class="stat-number">1981</div>
+          <div class="stat-label">Year Founded</div>
+          <div class="stat-desc">Established at Pokhara Industrial Estate with a vision to become Nepal's foremost furniture manufacturer.</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">9+</div>
+          <div class="stat-label">Ropanis of Facility</div>
+          <div class="stat-desc">A sprawling integrated manufacturing campus, 45% covered by production sheds, enabling end-to-end delivery.</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Notable Projects</div>
+          <div class="stat-desc">From five-star resorts to national institutions — each project executed with the same uncompromising standard.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="services">
+  <div class="container-wide">
+    <div class="section-header">
+      <div class="section-eyebrow">Products &amp; Services</div>
+      <h2 class="section-title">Integrated <em>Interior Solutions</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-num">01</div>
+        <span class="service-icon">🪵</span>
+        <div class="service-name">Custom Wooden Furniture</div>
+        <div class="service-desc">Bespoke, seasoned-wood furniture for home and office environments. Designed and manufactured in-house to exact specifications, from concept to delivery.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-num">02</div>
+        <span class="service-icon">🏨</span>
+        <div class="service-name">Turnkey Furniture Projects</div>
+        <div class="service-desc">Complete project-based supply and installation for hotels, banks, offices, and institutions. One point of contact from design brief to final handover.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-num">03</div>
+        <span class="service-icon">⚙️</span>
+        <div class="service-name">Full Interior Design &amp; Construction</div>
+        <div class="service-desc">End-to-end interior design and build services for hospitality and commercial spaces. Our in-house design team collaborates with clients from concept through execution — covering spatial planning, material selection, custom built-ins, and final finishing to deliver cohesive, premium environments.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-num">04</div>
+        <span class="service-icon">🪟</span>
+        <div class="service-name">Wood Carving &amp; Decorative Joinery</div>
+        <div class="service-desc">Design and installation of aluminium partitions, windows, and doors — precision-engineered for modern commercial interiors.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-num">05</div>
+        <span class="service-icon">✨</span>
+        <div class="service-name">Research & Development Department</div>
+        <div class="service-desc">Our dedicated R&D team continuously explores new materials, construction techniques, finishes, and design methodologies to push the boundaries of quality and innovation. This commitment ensures our output consistently meets — and sets — industry benchmarks in Nepal.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-num">06</div>
+        <span class="service-icon">🎨</span>
+        <div class="service-name">Furniture Retail</div>
+        <div class="service-desc">Our flagship showroom in central Pokhara offers a curated selection of furniture and furnishing accessories,serving both retail and trade clients. Conceived as a one-stop furniture and home furnishing destination — the first of its kind in the region.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ HOSPITALITY FOCUS ═══ -->
+<section class="hospitality">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Hospitality Expertise</div>
+      <h2 class="section-title">Crafting <em>Hotel Interiors</em><br>That Define Experience</h2>
+    </div>
+    <div class="hospitality-inner">
+      <div class="hospitality-text">
+        <p>The hospitality sector demands a unique convergence of aesthetics, durability, and precision. We understand that furniture in a five-star environment is not merely functional — it is an expression of the brand, a first impression, and a lasting memory for every guest.</p>
+        <p>Our team has furnished and fitted a significant and growing portfolio of Pokhara's hotels, resorts, and hospitality establishments — ranging from boutique properties to prominent resort brands. We bring the same attention to material quality, finish consistency, and on-schedule delivery that a demanding hospitality client requires.</p>
+        <p>With active mock-up and ongoing projects in our pipeline, we are well-positioned to be a trusted long-term furnishing partner for your establishment.</p>
+      </div>
+      <div>
+        <div class="hosp-projects">
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">The Fulbari Resort &amp; Spa</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Barahi, Lakeside</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Jomson Mountain Resort</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Bagaicha Resort</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Legacy</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Glory Inn</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Damaru, Pumdikot</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Temple Bell</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Fewa Camp</span>
+            <span class="hosp-project-tag">Completed</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">BnB Apartments</span>
+            <span class="hosp-project-tag" style="color:#E8D4A0">Ongoing</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Fewa Camp – NOMAD Studio</span>
+            <span class="hosp-project-tag" style="color:#E8D4A0">Ongoing</span>
+          </div>
+          <div class="hosp-project-item">
+            <span class="hosp-project-name">Hotel Pumdikot</span>
+            <span class="hosp-project-tag" style="color:#E8D4A0">Ongoing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ NOTABLE PROJECTS ═══ -->
+<section class="projects">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Project Portfolio</div>
+      <h2 class="section-title">A Legacy of<br><em>Distinguished Commissions</em></h2>
+    </div>
+    <p class="projects-intro">Over four decades, we have been entrusted by Nepal's most prominent institutions — from ADB-funded national projects to international embassies, universities, and luxury hospitality brands.</p>
+    <div class="projects-grid">
+      <div>
+        <div class="project-category">
+          <div class="project-cat-title">Institutions &amp; Development Projects</div>
+          <ul class="project-list">
+            <li>Middle-Marsyangdi Hydro-Electric Project</li>
+            <li>Kali Gandaki Hydro Electric Project "A"</li>
+            <li>Primary Education Development Project</li>
+            <li>Higher Education Project, Prithvi Narayan Campus</li>
+            <li>Pokhara University</li>
+            <li>Western Region Engineering Campus</li>
+            <li>Manipal College of Medical Sciences</li>
+            <li>College of Medical Sciences, Bharatpur</li>
+            <li>Gurkha Memorial Museum</li>
+            <li>The Indian Embassy, Pokhara</li>
+            <li>UNICEF &amp; UNFPA</li>
+            <li>JICA — Multiple Offices</li>
+            <li>GTZ – Urban Development Training Project</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="project-category">
+          <div class="project-cat-title">Commercial &amp; Financial</div>
+          <ul class="project-list">
+            <li>SBI Banks — 4 Branches, Pokhara</li>
+            <li>Nepal Rastra Bank Guest House</li>
+            <li>Nepal Share Markets, Pokhara</li>
+            <li>Om Finance Ltd., Pokhara</li>
+            <li>Pokhara Chamber of Commerce</li>
+            <li>Gandaki Trade House</li>
+            <li>Saleways Departmental Stores</li>
+            <li>CNN Ammarsingh Office</li>
+            <li>Pokhara Metropolis Office</li>
+            <li>Leprosy Hospital &amp; TB Hospital</li>
+            <li>St. Mary's School — Pokhara &amp; Gorkha</li>
+            <li>Annapurna View Point</li>
+            <li>Divya Nayan Eye Clinic</li>
+          </ul>
+        </div>
+        <div class="project-category" style="margin-top:40px">
+          <div class="project-cat-title">Active Ongoing Projects</div>
+          <ul class="project-list">
+            <li class="ongoing">BnB Apartments <span class="ongoing-badge">Mock-up Ongoing</span></li>
+            <li class="ongoing">Hotel Fewa Camp – NOMAD Studio <span class="ongoing-badge">Active</span></li>
+            <li class="ongoing">Hotel Pumdikot <span class="ongoing-badge">Active</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ QUOTE ═══ -->
+<div class="quote-section">
+  <div class="quote-mark">"</div>
+  <p class="quote-text">We do not simply furnish spaces — we create the environments in which memories are made, deals are struck, and guests return.</p>
+  <div class="quote-attr">Bindhyeshwori Home Centre &amp; Furniture Pvt. Ltd.</div>
+</div>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ CLIENTS ═══ -->
+<section class="clients-highlight">
+  <div class="container">
+    <div class="section-header" style="text-align:center">
+      <div class="section-eyebrow" style="justify-content:center">Trust &amp; Recognition</div>
+      <h2 class="section-title" style="text-align:center">Clients Who Have<br><em>Trusted Our Craft</em></h2>
+    </div>
+    <p class="clients-note">A selection of the organisations and establishments that have entrusted us with their interior environments over four decades of service.</p>
+    <div class="clients-grid">
+      <div class="client-item">The Fulbari Resort &amp; Spa</div>
+      <div class="client-item">Hotel Barahi, Lakeside</div>
+      <div class="client-item">Manipal College of Medical Sciences</div>
+      <div class="client-item">Pokhara University</div>
+      <div class="client-item">The Indian Embassy</div>
+      <div class="client-item">UNICEF &amp; UNFPA</div>
+      <div class="client-item">Asian Development Bank Projects</div>
+      <div class="client-item">SBI Bank — 4 Branches</div>
+      <div class="client-item">Nepal Rastra Bank</div>
+      <div class="client-item">Jomson Mountain Resort</div>
+      <div class="client-item">Gurkha Memorial Museum</div>
+      <div class="client-item">Pokhara Metropolis</div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Get In Touch</div>
+      <h2 class="section-title">Begin a<br><em>Conversation</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <div class="contact-label">Company</div>
+          <div class="contact-value">Bindhyeshwori Home Centre<br>&amp; Furniture Pvt. Ltd.</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Pokhara Industrial Estate<br>Pokhara, Gandaki Province, Nepal</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Showroom</div>
+          <div class="contact-value">Bindhyeshwori Plaza<br>Central Pokhara</div>
+        </div>
+      </div>
+      <div>
+        <div class="contact-item">
+          <div class="contact-label">Established</div>
+          <div class="contact-value">March 1981</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Chamber Membership</div>
+          <div class="contact-value">Pokhara Chamber of Commerce<br>and Industry</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Specialisation</div>
+          <div class="contact-value">Custom Furniture Manufacturing<br>Hospitality &amp; Institutional Turnkey Projects</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-logo">Bindhyeshwori Home Centre &amp; Furniture Pvt. Ltd.</div>
+  <div class="footer-tagline">Pokhara, Nepal · Est. 1981 · Four Decades of Craftsmanship</div>
+</footer>
+
+</body>
+</html>
